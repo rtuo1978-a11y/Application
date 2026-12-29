@@ -1,3 +1,5 @@
+> **Ancienne version, gardée en archive.** La version finale est dans [acevent](https://github.com/rtuo1978-a11y/acevent).
+
 # Apotheosis ACE — Application Django de gestion de banquet pour église
 
 Application web Django pour gérer un banquet d'église : tables, menu, inscriptions invités et choix de plats avec une période de modification de 2 minutes.
